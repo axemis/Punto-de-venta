@@ -1,0 +1,16 @@
+C:\Users\valdo\source\repos\tienda\tienda\bin\Debug\tienda.exe.config
+C:\Users\valdo\source\repos\tienda\tienda\bin\Debug\tienda.exe
+C:\Users\valdo\source\repos\tienda\tienda\bin\Debug\tienda.pdb
+C:\Users\valdo\source\repos\tienda\tienda\obj\Debug\tienda.csproj.AssemblyReference.cache
+C:\Users\valdo\source\repos\tienda\tienda\obj\Debug\tienda.Form1.resources
+C:\Users\valdo\source\repos\tienda\tienda\obj\Debug\tienda.Properties.Resources.resources
+C:\Users\valdo\source\repos\tienda\tienda\obj\Debug\tienda.csproj.GenerateResource.cache
+C:\Users\valdo\source\repos\tienda\tienda\obj\Debug\tienda.csproj.CoreCompileInputs.cache
+C:\Users\valdo\source\repos\tienda\tienda\obj\Debug\tienda.exe
+C:\Users\valdo\source\repos\tienda\tienda\obj\Debug\tienda.pdb
+C:\Users\valdo\source\repos\tienda\tienda\obj\Debug\tienda.exe.config
+C:\Users\valdo\source\repos\tienda\tienda\obj\Debug\tienda.Form2.resources
+C:\Users\valdo\source\repos\tienda\tienda\obj\Debug\tienda.Form3.resources
+C:\Users\valdo\source\repos\tienda\tienda\obj\Debug\tienda.Form4.resources
+C:\Users\valdo\source\repos\tienda\tienda\obj\Debug\tienda.Form5.resources
+C:\Users\valdo\source\repos\tienda\tienda\obj\Debug\tienda.Form6.resources
